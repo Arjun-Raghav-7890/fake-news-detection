@@ -1,0 +1,160 @@
+{
+  "demo": true,
+  "n_train": 480,
+  "n_test": 120,
+  "results_per_model": {
+    "logistic_regression": {
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "precision_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      },
+      "recall_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      }
+    },
+    "multinomial_nb": {
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "precision_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      },
+      "recall_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      }
+    },
+    "linear_svc": {
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "precision_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      },
+      "recall_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      }
+    },
+    "passive_aggressive": {
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          60
+        ]
+      ],
+      "precision_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      },
+      "recall_per_class": {
+        "FAKE": 1.0,
+        "REAL": 1.0
+      }
+    }
+  },
+  "selected_model": "logistic_regression",
+  "cross_validation": {
+    "folds": 5,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_f1": 1.0,
+    "std_f1": 0.0
+  },
+  "top_terms": {
+    "fake_terms": [
+      "click",
+      "hate",
+      "warning",
+      "doctors",
+      "insider",
+      "hoax",
+      "trick",
+      "secret",
+      "cure",
+      "conspiracy",
+      "leaked",
+      "lying",
+      "aliens",
+      "miracle",
+      "cover",
+      "unbelievable",
+      "scandal",
+      "government",
+      "exposed",
+      "hidden"
+    ],
+    "real_terms": [
+      "election",
+      "quarter",
+      "reported",
+      "said",
+      "according",
+      "session",
+      "minister",
+      "published",
+      "reuters",
+      "council",
+      "committee",
+      "researchers",
+      "budget",
+      "journal",
+      "meeting",
+      "university",
+      "policy",
+      "study",
+      "economy",
+      "statement"
+    ],
+    "classifier": "LogisticRegression"
+  },
+  "model_path": "models/demo_model.joblib"
+}

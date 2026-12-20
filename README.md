@@ -1,4 +1,5 @@
-# fake-news-detection
+# Fake News Detection
+
 A supervised ML system that classifies a news article as **FAKE** or **REAL**
 from its text alone (TF-IDF + linear classification), with a Streamlit web app
 for interactive predictions. Implements the procedure in `PROCEDURE.md`.
